@@ -189,7 +189,7 @@ export default function StartPage() {
 
       {/* Title */}
       <div className="text-center mb-10 animate-fade-in-up">
-        <h1 className="text-4xl font-bold text-violet-500 mb-3">
+        <h1 className="text-4xl font-bold text-yellow-500 mb-3">
           哄哄模拟器
         </h1>
         <p className="text-muted-foreground text-base">
